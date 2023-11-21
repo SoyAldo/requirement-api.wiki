@@ -6,16 +6,16 @@
 ```YML
 pathName:
   requirements:
+    minimumRequirements: 1
     requirement_name:
       type: "requirement type"
-      success_commands:
+      successActions:
       - "[ACTIONTYPE] ACTION"
       - "[ACTIONTYPE] ACTION"
-      deny_commands:
+      denyActions:
       - "[ACTIONTYPE] ACTION"
       - "[ACTIONTYPE] ACTION"
-      optional: true
-  deny_commands:
+  denyActions:
     - "[ACTIONTYPE] ACTION"
     - "[ACTIONTYPE] ACTION"
 ```
